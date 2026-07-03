@@ -5,6 +5,7 @@ import java.util.List;
 public interface IRepository<T> {
     T save(T entity);
     T findById(Long id);
+    T findByProductId(String productId); // Look up by the String UUID business key
     List<T> findAll();
     void delete(Long id);
     long count();
